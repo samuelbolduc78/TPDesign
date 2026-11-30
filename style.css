@@ -1,11 +1,52 @@
 
-.sousEntete{
+.entete{
+background: linear-gradient(0deg, #68D943 0%, #083B01 74.04%);
+height: auto;
+}
+.hautEntete{
 display: flex;
 flex-direction: row;
 justify-content: center;
+margin-top: 1.5rem;
+}
+.hautEntete{
+justify-content: space-between;
+text-align: center;
+}
+.btnsAide{
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.btnsAide> span{
+padding: 0.5rem;
+margin-left: 3.5rem;
+border-radius: 3rem;
+background: #000000;
+box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+color: white;
+}
+.btnCreer> button{
+padding: 1rem;
+margin-right: 3.5rem;
+border-radius: 3rem;
+background: #000000;
+box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+color: white;
+}
+.img{
+max-width: 3.66rem;
+max-height: 2rem;
+
 }
 .sousEntete{
+margin-top: 2rem;
 display: flex;
+flex-direction: row;
+justify-content: center;
+
+}
+.sousEntete{
 justify-content: space-evenly;
 }
 .sousEntete > button{
@@ -16,8 +57,34 @@ align-items: center;
 justify-content: center;
 text-align: center;
 width: 12rem;
-border-radius: 4.68rem;
-background: var(--Quatrime-Couleur, #76DB66);
+border-radius: 3rem;
+background: #76DB66;
 box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
 
+}
+.textePremier{
+    text-align: center;
+}
+.boutonRecherche{
+    display: flex;
+    justify-content: center;
+   
+}
+.boutonRecherche>input{
+   width: 40rem;
+   height: 2rem;
+   margin: 3rem;
+   border-radius: 2rem;
+   
+}
+.produitPromo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.produitPromo{
+    margin: 20rem;
+    margin-top: 0;
 }

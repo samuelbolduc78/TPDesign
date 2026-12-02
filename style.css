@@ -1,213 +1,354 @@
-@import url('https://fonts.googleapis.com/css2?family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap');
-body{
+@import url("https://fonts.googleapis.com/css2?family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap");
+body {
   font-family: "Saira Condensed", sans-serif;
-}
-.entete{
-background: linear-gradient(0deg, #68D943 0%, #083B01 74.04%);
-height: 35vh;
-}
-.hautEntete{
-display: flex;
-flex-direction: row;
-justify-content: center;
-padding-top: 2rem;
-}
-.hautEntete{
-justify-content: space-between;
-text-align: center;
-}
-.btnsAide{
-display: flex;
-flex-direction: column;
-justify-content: center;
-}
-.btnsAide> span{
-padding: 0.5rem;
-margin-left: 3.5rem;
-border-radius: 3rem;
-background: #000000;
-box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
-color: white;
-}
-.btnCreer> button{
-padding: 1rem;
-margin-right: 3.5rem;
-border-radius: 3rem;
-background: #000000;
-box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
-color: white;
-}
-.image-10{
-max-width: 3.66rem;
-max-height: 2rem;
 
 }
-.sousEntete{
-margin-top: 2rem;
-display: flex;
-flex-direction: row;
-justify-content: center;
+
+/*/////////////////////////// Section Entete /////////////////////////*/
+
+.entete {
+  background: linear-gradient(0deg, #68d943 0%, #083b01 74.04%);
+  height: 20vh;
+}
+.hautEntete {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-top: 2rem;
+}
+.hautEntete {
+  justify-content: space-between;
+  text-align: center;
+}
+.sectionAide {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-left: 5rem;
+}
+.sectionAide > .btnsAide > span {
+  padding: 0.5rem;
+  margin-left: 3.5rem;
+  border-radius: 3rem;
+  background: #000000;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  font-weight: bolder;
+  margin-top: 1rem;
+  border: rgb(97, 95, 95) 2px solid;
+}
+.sectionAide > .btnsAide > span > a {
+  text-decoration: none;
+  color: white;
+}
+.btnsAide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+.btnCreer > button {
+  padding: 1rem;
+  margin-right: 5rem;
+  border-radius: 3rem;
+  background: #000000;
+  box-shadow: 0 6px 6px 0 rgba(0, 0, 0, 0.25);
+  color: white;
+  font-weight: bolder;
+  border: rgb(97, 95, 95) 2px solid;
+}
+.image-10 {
+  max-width: 3.66rem;
+  max-height: 2rem;
+}
+.sousEntete {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background: var(--Sixime-couleur, #269801);
+  height: 50%;
+  align-items: center;
+}
+.sousEntete {
+  justify-content: space-evenly;
+}
+.sousEntete > button {
+  padding: 1rem;
+  height: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 12rem;
+  border-radius: 3rem;
+  background: #76db66;
+  box-shadow: 0 6px 6px 0 rgba(0, 0, 0, 0.25);
+  border: rgb(97, 95, 95) 2px solid;
+  font-weight: bolder;
+}
+
+/*/////////////////////////// Section Corps /////////////////////////*/
+
+.textePremier {
+  text-align: center;
+  margin-top: 12.5rem;
+  background: linear-gradient(
+    270deg,
+    rgba(55, 210, 5, 0.75) 0%,
+    rgba(21, 101, 1, 0.75) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.boutonRecherche {
+  display: flex;
+  justify-content: center;
+}
+.boutonRecherche > input {
+  width: 40rem;
+  height: 2rem;
+  margin: 3rem;
+  border-radius: 2rem;
+}
+.textePromotion {
+  background: linear-gradient(
+    270deg,
+    rgba(55, 210, 5, 0.75) 0%,
+    rgba(21, 101, 1, 0.75) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  justify-self: center;
+  align-self: center;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: rgb(0, 0, 0);
+  font-size: 4rem;
+}
+
+.fondCouleur {
+  background-color:rgb(221, 221, 221);
+  width: 25vw;
+  justify-self: center;
+  align-self: center;
+  border-radius: 0.5rem;
+}
+
+/*/////////////////////////// Section Produit Promotion /////////////////////////*/
+
+.produitPromo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+.produitPromo > .produitImg {
+  display: flex;
+  background-color: rgb(86, 86, 86);
+  width: 15rem;
+  height: 20rem;
+  justify-content: center;
+  align-items: self-start;
+  border-radius: 0.75rem;
+}
+.produitPromo > .produitImg > img {
+  margin-top: 1.2rem;
+}
+.conteneurPromo {
+  display: flex;
+  flex-direction: row;
+  gap: 7rem;
+  justify-content: center;
+  margin-top: 5rem;
+  background-color: rgb(197, 194, 194);
+  border-radius: 0.75rem;
+  height: 125vh;
+}
+.filtre {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 110vh;
+  background-color: rgb(86, 86, 86);
+  border-radius: 0.75rem;
+  width: 10vw;
+}
+.filtre > button {
+  padding: 1.5rem;
+  width: 7vw;
+  border-radius: 0.75rem;
+}
+.filtre {
+  justify-content: space-evenly;
+}
+
+/*/////////////////////////// Section des liens d'autre page /////////////////////////*/
+
+.lienOrdi {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2rem;
+  background: #269801;
+  width: 35vw;
+  height: 30vh;
+}
+.lienPiece {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2rem;
+  background: #269801;
+  width: 35vw;
+  height: 30vh;
+}
+.lienOrdi > button {
+  padding: 2rem;
+  width: 15rem;
+  border-radius: 1rem;
+}
+.lienPiece > button {
+  padding: 2rem;
+  width: 15rem;
+  border-radius: 1rem;
+}
+.lienPiece {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2rem;
+  background: #269801;
+  width: 35vw;
+  height: 30vh;
+}
+.pageLien {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 10rem;
+  gap: 15rem;
+}
+/*/////////////////////////// Section nouveautez /////////////////////////*/
+
+.nouveauxProduits {
+  margin-top: 10rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 12rem;
+}
+.nouveauxProduits > h1 {
+  font-size: 4rem;
+}
+.produitNouveau {
+  display: flex;
+  overflow: scroll;
+  flex-wrap: nowrap;
+  gap: 3rem;
+}
+.produitNouveau > .imgNv {
+  display: flex;
+  background-color:rgb(140, 138, 138);
+  width: 15rem;
+  height: 20rem;
+  justify-content: center;
+  align-items: self-start;
+  border-radius: 0.75rem;
+  
+}
+.produitNouveau > .imgNv > img {
+  margin-top: 1.2rem;
+  padding: 1rem;
+}
+.entreprise {
+  margin-top: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
 }
-.sousEntete{
-justify-content: space-evenly;
-}
-.sousEntete > button{
-padding: 1rem;
-height: 1rem;
-display: flex;
-align-items: center;
-justify-content: center;
-text-align: center;
-width: 12rem;
-border-radius: 3rem;
-background: #76DB66;
-box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+.ConteneurEntreprise {
+  display: flex;
+  flex-direction: column;
+  border-radius: 2rem;
+  background: #269801;
+  width: 60vw;
+  height: 50vh;
+  justify-content: center;
+  align-items: center;
 
 }
-.textePremier{
-    text-align: center;
-    margin-top: 5rem;
-}
-.boutonRecherche{
-    display: flex;
-    justify-content: center;
-   
-}
-.boutonRecherche>input{
-   width: 40rem;
-   height: 2rem;
-   margin: 3rem;
-   border-radius: 2rem;
-   
-}
-.textePromotion{
-    background: linear-gradient(270deg, #40F904 32.4%, #156501 67.97%);
-    justify-self: center;
-    align-self: center;
-    padding: 0.5rem;
-    border-radius: 0.5rem;
-    color: rgb(0, 0, 0);
-}
-.produitPromo{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr ;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 3rem; 
 
-}
-.produitPromo > .produitImg{
-    display: flex;
-    background-color: rgb(169, 169, 169);
-    width: 15rem;
-    height: 20rem;
-    justify-content: center;
-    align-items: self-start;
-    border-radius: 0.75rem;
-}
-.produitPromo > .produitImg > img{
-margin-top: 1.2rem;
-}
-.conteneurPromo{
-    display: flex;
-    flex-direction: row;
-    gap: 7rem;
-    justify-content: center;
-    margin-top: 5rem;
+/*/////////////////////////// Section carte interactive /////////////////////////*/
 
+.courrielInput {
+  margin-top: 10rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-bottom: 5rem;
 }
-.filtre{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+.carteInteractive {
+  margin-top: 15rem;
+  margin-left: 12rem;
 }
-.filtre > button{
-    padding: 1.5rem;    
-}
-.filtre{
-    justify-content: space-evenly;
-}
-.pageLien{
-    display: flex;
-    flex-direction: row;
-    gap: 7rem;
-    justify-content: center;
-    margin-top: 10rem;
-}
-.Ordi{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-.Piece{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-.nouveauxProduits{
-    margin-top: 10rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin-left: 12rem;
-}
-.produitNouveau{
-    display: flex;
-    overflow:scroll;
-    flex-wrap: nowrap;
 
+/*/////////////////////////// Section pied de page /////////////////////////*/
+
+.sectionContact {
+  margin-top: 10rem;
+  display: flex;
+  flex-direction: column;
 }
-.entreprise{
-    margin-top: 10rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.titreContact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5rem;
 }
-.courrielInput{
-    margin-top: 10rem;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    margin-bottom: 5rem;
+.contactInfo {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
 }
-.pieddepage{
-    display: flex;
-    height: 65vh;
-    background: var(--septieme-couleur, #083B01);
-    flex-direction: column;
+.lien1 > li {
+  list-style: none;
+  font-size: 1.5rem;
 }
-.pieddepageLien{
-    margin-top: 5rem;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
+.lien2 > li {
+  list-style: none;
+  font-size: 1.5rem;
 }
-.carteInteractive{
-    margin-top: 15rem;
-    margin-left: 12rem;
+.lien3 > li {
+  list-style: none;
+  font-size: 1.25rem;
 }
-.sectionContact{
-    margin-top: 10rem;
-    display: flex;
-    flex-direction: column;
+.pieddepage {
+  display: flex;
+  height: 65vh;
+  background: var(--septieme-couleur, #083b01);
+  flex-direction: column;
 }
-.titreContact{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 5rem;
+.pieddepageLien {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
 }
-.contactInfo{
-    margin-top:5rem;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
+@media (min-width: 576px) and (max-width: 991px) {
 }
-@media (min-width:576px) and (max-width:991px) {
-};
-@media (min-width:992px) {			
+@media (min-width: 992px) {
 }

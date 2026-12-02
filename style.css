@@ -1,4 +1,7 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap');
+body{
+  font-family: "Saira Condensed", sans-serif;
+}
 .entete{
 background: linear-gradient(0deg, #68D943 0%, #083B01 74.04%);
 height: auto;
@@ -34,7 +37,7 @@ background: #000000;
 box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
 color: white;
 }
-.img{
+.image-10{
 max-width: 3.66rem;
 max-height: 2rem;
 
@@ -83,8 +86,39 @@ box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
+    gap: 3rem; 
+
 }
-.produitPromo{
-    margin: 20rem;
-    margin-top: 0;
+.produitPromo > .produitImg{
+    display: flex;
+    background-color: rgb(169, 169, 169);
+    width: 15rem;
+    height: 20rem;
+    justify-content: center;
+    align-items: self-start;
+    border-radius: 0.75rem;
+}
+.produitPromo > .produitImg > img{
+margin-top: 1.2rem;
+}
+.conteneurPromo{
+    display: flex;
+    flex-direction: row;
+    gap: 7rem;
+    justify-content: center;
+    margin-top: 5rem;
+
+}
+.filtre{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    
+}
+.filtre > button{
+    padding: 1.5rem;    
+}
+.filtre{
+    justify-content: space-evenly;
 }

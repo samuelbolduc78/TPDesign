@@ -1,7 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap");
 body {
   font-family: "Saira Condensed", sans-serif;
-
 }
 
 /*/////////////////////////// Section Entete /////////////////////////*/
@@ -131,7 +130,7 @@ body {
 }
 
 .fondCouleur {
-  background-color:rgb(221, 221, 221);
+  background-color: rgb(221, 221, 221);
   width: 25vw;
   justify-self: center;
   align-self: center;
@@ -259,13 +258,12 @@ body {
 }
 .produitNouveau > .imgNv {
   display: flex;
-  background-color:rgb(140, 138, 138);
+  background-color: rgb(140, 138, 138);
   width: 15rem;
   height: 20rem;
   justify-content: center;
   align-items: self-start;
   border-radius: 0.75rem;
-  
 }
 .produitNouveau > .imgNv > img {
   margin-top: 1.2rem;
@@ -276,7 +274,6 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-
 }
 .ConteneurEntreprise {
   display: flex;
@@ -287,21 +284,35 @@ body {
   height: 50vh;
   justify-content: center;
   align-items: center;
-
 }
 
 /*/////////////////////////// Section carte interactive /////////////////////////*/
 
 .courrielInput {
   margin-top: 10rem;
+  margin-bottom: 5rem;
   display: flex;
   flex-direction: row;
   justify-content: center;
-  margin-bottom: 5rem;
 }
 .carteInteractive {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin-top: 15rem;
-  margin-left: 12rem;
+  flex-direction: column;
+}
+.carte {
+  border: 0.5rem solid black;
+  border-radius: 2rem;
+  width: 50vw;
+  height: 50vh;
+  overflow: scroll;
+  scrollbar-width: none;
+}
+.carte > span {
+  width: 150vw;
+  width: 150vh;
 }
 
 /*/////////////////////////// Section pied de page /////////////////////////*/

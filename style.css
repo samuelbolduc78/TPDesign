@@ -1,4 +1,61 @@
 @import url("https://fonts.googleapis.com/css2?family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+@keyframes carouselImage {
+  0%{
+    transform: translateX(0rem);
+  }
+  10%{
+    transform: translateX(0rem);
+  }
+  30%{
+    transform: translateX(-63.75rem);
+  }
+  50%{
+    transform: translateX(-127.5rem);
+  }
+  75%{
+    transform: translateX(-191.25rem);
+  }
+  90%{
+    transform: translateX(-255rem);
+  }
+}
+@keyframes chargement{
+  0%{
+    transform: rotate(0deg);
+    opacity: 0%;
+  }
+  10%{
+    transform: rotate(0deg);
+    opacity: 100%;
+  }
+  15%{
+    transform: rotate(60deg);
+  }
+  30%{
+    transform: rotate(120deg);
+  }
+  50%{
+    transform: rotate(180deg);
+  }
+  75%{
+    transform: rotate(240deg);
+  }
+  90%{
+    transform: rotate(300deg);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+@keyframes opaciteAnim{
+  from{
+    opacity: 0%;
+  }
+  to{
+    opacity: 100%;
+  }
+}
 body {
   font-family: "Saira Condensed", sans-serif;
 }
@@ -89,9 +146,33 @@ body {
   border: rgb(97, 95, 95) 2px solid;
   font-weight: bolder;
 }
-
+/*/////////////////////////// Section Carousel /////////////////////////*/
+.imgPromo{
+  display: flex;
+  width: 80%;
+  justify-self: center;
+}
+.carouselImg{
+  display: flex;
+  flex-direction: row;
+  overflow: scroll;
+  margin-top: 10rem;
+  scrollbar-width: none;
+  scroll-snap-type: mandatory;
+  border-radius: 0.5rem;
+  border: #c6c6c6 0.5rem solid;
+  background-color: #000;
+}
+.carouselImg > li{
+  scroll-snap-type: center;
+  list-style-type: none;
+}
+.carouselImg > li > img{
+  animation: carouselImage 10s infinite;
+  transition: ease-in-out;
+  display: flex;
+}
 /*/////////////////////////// Section Corps /////////////////////////*/
-
 .textePremier {
   text-align: center;
   margin-top: 12.5rem;
@@ -103,6 +184,7 @@ body {
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  font-size: 5rem;
 }
 .boutonRecherche {
   display: flex;
@@ -110,7 +192,7 @@ body {
 }
 .boutonRecherche > input {
   width: 45vw;
-  height: 2rem;
+  height: 5vh;
   margin: 3rem;
   border-radius: 2rem;
 }
@@ -154,16 +236,33 @@ body {
   display: flex;
   background-color: rgb(86, 86, 86);
   width: 15vw;
-  height: 35vh;
+  height: 40vh;
   justify-content: center;
   align-items: self-start;
   border-radius: 0.75rem;
+  border: none;
+  transition: 0.5s ease-out all ;
+  flex-direction: column;
+  color: #c5d5bd;
+}
+.produitPromo > .produitImg > h2 {
+  font-size: 1rem;
+  text-wrap: wrap;
+  text-align: center;
+}
+.produitPromo > .produitImg > input:checked{
+    background-color:#76db66;
+}
+.produitPromo > .produitImg:focus {
+  background-color:#76db66;
+  transition: 0.75s ease-in all ;
+  color: #424242;
 }
 .produitPromo > .produitImg > img {
-  margin-top: 1.2rem;
-   width: 12vw;
+  width: 12vw;
   height: 20vh;
   border-radius: 1rem;
+  align-self: center;
 }
 .conteneurPromo {
   display: flex;
@@ -192,7 +291,7 @@ body {
   border-radius: 0.75rem;
   font-weight: bold;
   border: none;
-  background-color: rgb(208, 209, 208);
+  background-color: rgb(255, 255, 255);
 }
 .filtre > button >p {
   display: flex;
@@ -202,7 +301,7 @@ body {
   font-size: 1rem;
 }
 .filtre > h1 {
-  color: #d4d4d4;
+  color: #ffffff;
 }
 .filtre {
   justify-content: space-evenly;
@@ -245,6 +344,19 @@ body {
   font-size: 1.5rem;
   background-color: #76db66;
 }
+.lienOrdi > button::after {
+  display: block;
+  content: "→";
+}
+.lienOrdi > button:focus::after {
+  display: block;
+  content: " ↻";
+  animation: chargement 1s linear;
+  opacity: 100;
+}
+.lienOrdi > button:focus {
+  background-color: #7b7e7b;
+}
 .lienPiece > button {
   padding: 2rem;
   width: 15rem;
@@ -253,6 +365,19 @@ body {
   font-weight: bold;
   font-size: 1.5rem;
   background-color: #76db66;
+}
+.lienPiece > button::after {
+  display: block;
+  content: "→";
+}
+.lienPiece > button:focus::after {
+  display: block;
+  content: " ↻";
+  animation: chargement 1s linear;
+  opacity: 100;
+}
+.lienPiece > button:focus {
+  background-color: #7b7e7b;
 }
 .lienPiece {
   display: flex;
@@ -286,8 +411,12 @@ body {
 .produitNouveau {
   display: flex;
   overflow: scroll;
+  scrollbar-width: none;
   flex-wrap: nowrap;
   gap: 3rem;
+  border: rgb(161, 160, 160) solid 0.5rem;
+  border-end-start-radius: 2rem;
+  border-start-start-radius: 2rem;
 }
 .produitNouveau > .imgNv {
   display: flex;
@@ -297,6 +426,12 @@ body {
   justify-content: center;
   align-items: self-start;
   border-radius: 0.75rem;
+  transition: 0.75s ease-out;
+}
+.produitNouveau > .imgNv:hover {
+  background-color: rgb(200,199, 199);
+  transform: scale(0.5rem);
+  transition: 0.75s ease-in;
 }
 .produitNouveau > .imgNv > img {
   margin-top: 1.2rem;
@@ -318,8 +453,26 @@ body {
   width: 20rem;
   background-color: #76db66;
 }
+.ConteneurEntreprise > button:focus > h2 {
+  opacity: 0;
+transition: all 1s ease-in-out;
+}
+.ConteneurEntreprise > button:focus::after {
+opacity: 100;
+content: "Merci!";
+font-size: 2.5rem;
+color: #76db66;
+transition: all 1s ease-in;
+}
+.ConteneurEntreprise > button:focus {
+background: none;
+transition: all 1s ease-in-out;
+
+}
 .ConteneurEntreprise > h1 {
-  font-size: 3rem;
+font-size: 3rem;
+position: absolute;
+top: 3rem;
 }
 .ConteneurEntreprise {
   display: flex;
@@ -337,6 +490,7 @@ body {
   height: 50vh;
   justify-content: center;
   align-items: center;
+  position: relative;
 }
 
 /*/////////////////////////// Section carte interactive /////////////////////////*/
@@ -428,8 +582,6 @@ body {
 }
 .titreContact {
   display: flex;
-  justify-content: center;
-  align-items: center;
   margin-top: 5rem;
   border-radius: 75px;
   background: var(--Couleur-Principale, #76db66);

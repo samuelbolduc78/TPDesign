@@ -6,8 +6,10 @@
     <title>MemoryExpress</title>
 <link rel="stylesheet" href="normalize.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=mail" />
 </head>
 <body>
+    
     <Section class="entete">
         <section class="hautEntete">
         <div class="sectionAide">
@@ -37,20 +39,27 @@
      </div>
         <h1 class="textePremier">Trouvez les produits technologiques de vos rêve: <br> avec une recherche</h1>
         <div class="boutonRecherche">
-        <input type="text" name="boutonDeRecherche" >
+        <input type="text" name="boutonDeRecherche" placeholder="Recherche" >
     </div>
     <div class="fondCouleur">
     <h1 class="textePromotion">Nos promotion %</h1>
     </div>
     <div class="conteneurPromo">
         <span class="filtre">
-            <button>Filtre</button>
-            <button>Ordinateur de bureau</button>
-            <button>Ordinateur portable</button>
-            <button>Pièces</button>
-            <button>Accessoire</button>
-            <button>En offre</button>
-            <button>Disponibilité</button>
+            <h1>Filtre</h1>
+            <div class="ligneBriseur"></div>
+            <button><p>Ordinateur de bureau</p></button>
+            <div class="ligneBriseur"></div>
+            <button><p>Ordinateur portable</p></button>
+            <div class="ligneBriseur"></div>
+            <button><p>Pièces</p></button>
+            <div class="ligneBriseur"></div>
+            <button><p>Accessoire</p></button>
+            <div class="ligneBriseur"></div>
+            <button><p>En offre</p></button>
+            <div class="ligneBriseur"></div>
+            <button><p>Disponibilité</p></button>
+            <div class="ligneBriseur"></div>
         </span>
         <span class="produitPromo">
             <div class="produitImg">
@@ -108,14 +117,19 @@
             <span><img src="img/map.svg" alt="" srcset=""></span>
         </div>
      </Section>
-     <Section class="courriel">
-        <div class="courrielInput">
-            <h1>Recevez des informations sur nos <br> promotions avec votre courriel</h1>
-            <div class="boutonRecherche">
-            <input type="text" name="boutonDeRecherche" >
+     <section class="conteneurCourriel">
+     <div class="courriel">
+         <div class="courrielInput">
+             <h1 class="texteCourriel">Recevez des informations sur nos promotions avec votre courriel</h1>
+             <span class="material-symbols-outlined mail">
+                 mail
+            </span>
+             <div class="boutonRecherche">
+                    <input type="text" name="boutonDeRecherche" placeholder="Votre Courriel">
+                </div>
             </div>
         </div>
-     </Section>
+        </section>
      <Section class="pieddepage">
         <div class="pieddepageLien">
             <ul class="lien1">
@@ -140,12 +154,19 @@
                 <li>Produit à être débarassé</li>
             </ul>
         </div class="sectionContact">
-            <div class="titreContact">
-                <h1>Nos contacts</h1>
+            <div class="Contact">
+                <h1 class="titreContact">Nos contacts</h1>
             </div>
             <span class="contactInfo">
-                <button class="btnCreer">Créer un compte</button>
-                <div class="contactImg"></div>
+                <button class="btnCreerFin">Créer un compte</button>
+                <div class="contactImg"> 
+                    <ul class="contactImgConteneur">
+                        <li><img src="img/contact/image-12.png" alt=""></li>
+                        <li><img src="img/contact/image-4.png" alt=""></li>
+                        <li><img src="img/contact/image-5.png" alt=""></li>
+                        <li><img src="img/contact/image-23.png" alt=""></li>
+                    </ul>
+                </div>
                 <img class="img" src="img\image-10.png" alt="logo" srcset="" width="177.942px" height="97px">            
             </span>
      </Section>

@@ -8,6 +8,8 @@ body {
 .entete {
   background: linear-gradient(0deg, #68d943 0%, #083b01 74.04%);
   height: 20vh;
+    width: 100%;
+
 }
 .hautEntete {
   display: flex;
@@ -107,7 +109,7 @@ body {
   justify-content: center;
 }
 .boutonRecherche > input {
-  width: 40rem;
+  width: 45vw;
   height: 2rem;
   margin: 3rem;
   border-radius: 2rem;
@@ -127,11 +129,12 @@ body {
   border-radius: 0.5rem;
   color: rgb(0, 0, 0);
   font-size: 4rem;
+  text-wrap: nowrap;
 }
 
 .fondCouleur {
   background-color: rgb(221, 221, 221);
-  width: 25vw;
+  width: 30rem;
   justify-self: center;
   align-self: center;
   border-radius: 0.5rem;
@@ -150,14 +153,17 @@ body {
 .produitPromo > .produitImg {
   display: flex;
   background-color: rgb(86, 86, 86);
-  width: 15rem;
-  height: 20rem;
+  width: 15vw;
+  height: 35vh;
   justify-content: center;
   align-items: self-start;
   border-radius: 0.75rem;
 }
 .produitPromo > .produitImg > img {
   margin-top: 1.2rem;
+   width: 12vw;
+  height: 20vh;
+  border-radius: 1rem;
 }
 .conteneurPromo {
   display: flex;
@@ -167,7 +173,7 @@ body {
   margin-top: 5rem;
   background-color: rgb(197, 194, 194);
   border-radius: 0.75rem;
-  height: 125vh;
+  height: 150vh;
 }
 .filtre {
   margin-top: 5rem;
@@ -184,9 +190,28 @@ body {
   padding: 1.5rem;
   width: 7vw;
   border-radius: 0.75rem;
+  font-weight: bold;
+  border: none;
+  background-color: rgb(208, 209, 208);
+}
+.filtre > button >p {
+  display: flex;
+  text-wrap: wrap;
+  text-align: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+.filtre > h1 {
+  color: #d4d4d4;
 }
 .filtre {
   justify-content: space-evenly;
+}
+.ligneBriseur {
+  background-color: aliceblue;
+  height: 0.2rem;
+  width: 5rem;
+  border-radius: 10rem;
 }
 
 /*/////////////////////////// Section des liens d'autre page /////////////////////////*/
@@ -215,11 +240,19 @@ body {
   padding: 2rem;
   width: 15rem;
   border-radius: 1rem;
+  border: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  background-color: #76db66;
 }
 .lienPiece > button {
   padding: 2rem;
   width: 15rem;
   border-radius: 1rem;
+  border: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  background-color: #76db66;
 }
 .lienPiece {
   display: flex;
@@ -236,7 +269,7 @@ body {
   flex-direction: row;
   justify-content: center;
   margin-top: 10rem;
-  gap: 15rem;
+  gap: 10rem;
 }
 /*/////////////////////////// Section nouveautez /////////////////////////*/
 
@@ -275,11 +308,31 @@ body {
   justify-content: center;
   align-items: center;
 }
+.ConteneurEntreprise > button {
+  border: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  border-radius: 2rem;
+  padding: 2.5rem;
+  margin-top: 5rem;
+  width: 20rem;
+  background-color: #76db66;
+}
+.ConteneurEntreprise > h1 {
+  font-size: 3rem;
+}
 .ConteneurEntreprise {
   display: flex;
   flex-direction: column;
   border-radius: 2rem;
-  background: #269801;
+  background: var(
+    --Gradient-optionnelle,
+    linear-gradient(
+      314deg,
+      rgba(8, 59, 1, 0.8) 46.2%,
+      rgba(23, 151, 13, 0.8) 88.06%
+    )
+  );
   width: 60vw;
   height: 50vh;
   justify-content: center;
@@ -289,18 +342,61 @@ body {
 /*/////////////////////////// Section carte interactive /////////////////////////*/
 
 .courrielInput {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "texteCourriel mail" "boutonRecherche boutonRecherche";
+  align-content: center;
+  font-size: 1.5rem;
+}
+.texteCourriel {
+  grid-area: texteCourriel;
+  margin-left: 3rem;
+}
+.mail {
+  grid-area: mail;
+  align-self: center;
+  margin-right: 3rem;
+  color: #1edb01;
+}
+.boutonRecherche {
+  grid-area: boutonRecherche;
+}
+.courriel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.conteneurCourriel {
+  width: 49vw;
+  height: 50vh;
+  background: var(
+    --Gradient-optionnelle,
+    linear-gradient(
+      314deg,
+      rgba(8, 59, 1, 0.8) 46.2%,
+      rgba(23, 151, 13, 0.8) 88.06%
+    )
+  );
+  display: flex;
+  border-radius: 5rem;
+  justify-self: center;
+  padding: 1rem;
   margin-top: 10rem;
   margin-bottom: 5rem;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
 }
+/*/////////////////////////// Section courriel /////////////////////////*/
+
 .carteInteractive {
   display: flex;
   align-items: center;
   justify-content: center;
   margin-top: 15rem;
   flex-direction: column;
+  background-color: rgb(197, 194, 194);
+  height: 75vh;
+}
+.carteInteractive > h1 {
+  font-size: 3.5rem;
 }
 .carte {
   border: 0.5rem solid black;
@@ -309,10 +405,13 @@ body {
   height: 50vh;
   overflow: scroll;
   scrollbar-width: none;
+  background-color: rgb(170, 206, 255);
+  margin-bottom: 5rem;
 }
 .carte > span {
-  width: 150vw;
-  width: 150vh;
+  display: flex;
+  width: 75vw;
+  height: 75vw;
 }
 
 /*/////////////////////////// Section pied de page /////////////////////////*/
@@ -322,11 +421,43 @@ body {
   display: flex;
   flex-direction: column;
 }
+.Contact {
+  width: 20vw;
+  display: flex;
+  align-self: center;
+}
 .titreContact {
   display: flex;
   justify-content: center;
   align-items: center;
   margin-top: 5rem;
+  border-radius: 75px;
+  background: var(--Couleur-Principale, #76db66);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  border: 3px solid #000;
+  padding: 1.5rem;
+  text-wrap: nowrap;
+}
+.contactImgConteneur > li > img {
+  width: 3vw;
+  height: 5vh;
+  list-style: none;
+
+}
+.contactImgConteneur > li {
+  list-style: none;
+}
+.contactImgConteneur {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+}
+.contactImg {
+  background: var(--Couleur-Principale, #76db66);
+  width: 25rem;
+  border-radius: 50px;
+  border: 5px solid var(--couleur-de-base, #000);
+  box-shadow: 0 4px 4px 2px rgba(0, 0, 0, 0.5);
 }
 .contactInfo {
   margin-top: 5rem;
@@ -334,30 +465,49 @@ body {
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  gap: 10rem;
 }
 .lien1 > li {
   list-style: none;
   font-size: 1.5rem;
+  color: white;
+  margin-bottom: 2rem;
 }
 .lien2 > li {
   list-style: none;
   font-size: 1.5rem;
+  color: white;
+  margin-bottom: 2rem;
 }
 .lien3 > li {
   list-style: none;
   font-size: 1.25rem;
+  color: white;
+  margin-bottom: 2rem;
 }
 .pieddepage {
   display: flex;
-  height: 65vh;
+  height: 90vh;
   background: var(--septieme-couleur, #083b01);
   flex-direction: column;
+  width: 100%;
 }
 .pieddepageLien {
   margin-top: 5rem;
   display: flex;
   flex-direction: row;
   justify-content: center;
+  gap: 10rem;
+}
+.btnCreerFin{
+  padding: 2rem;
+  background: #000000;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  font-weight: bolder;
+  border: rgb(97, 95, 95) 2px solid;
+  color: white;
+  border-radius: 5rem;
+  text-wrap: nowrap;
 }
 @media (min-width: 576px) and (max-width: 991px) {
 }

@@ -1,24 +1,33 @@
 @import url("https://fonts.googleapis.com/css2?family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
-@keyframes carouselImage {
+/* @keyframes carouselImage {
   0%{
-    transform: translateX(0rem);
+    transform: translateX(0%);
   }
   10%{
-    transform: translateX(0rem);
+    transform: translateX(0%);
   }
   30%{
-    transform: translateX(-63.75rem);
+    transform: translateX(-63.75%);
   }
   50%{
-    transform: translateX(-127.5rem);
+    transform: translateX(-127.5%);
   }
   75%{
-    transform: translateX(-191.25rem);
+    transform: translateX(-191.25%);
   }
   90%{
-    transform: translateX(-255rem);
+    transform: translateX(-255%);
   }
+} */
+@keyframes carouselImage {
+from{
+  transform: translateX(0%);
+}
+to{
+  transform: translateX(-407.5%);
+}
+
 }
 @keyframes chargement{
   0%{
@@ -65,7 +74,7 @@ body {
 .entete {
   background: linear-gradient(0deg, #68d943 0%, #083b01 74.04%);
   height: 20vh;
-    width: 100%;
+  width: 100%;
 
 }
 .hautEntete {
@@ -116,10 +125,6 @@ body {
   font-weight: bolder;
   border: rgb(97, 95, 95) 2px solid;
 }
-.image-10 {
-  max-width: 3.66rem;
-  max-height: 2rem;
-}
 .sousEntete {
   margin-top: 2rem;
   display: flex;
@@ -139,12 +144,16 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  width: 12rem;
+  width: 10rem;
   border-radius: 3rem;
   background: #76db66;
   box-shadow: 0 6px 6px 0 rgba(0, 0, 0, 0.25);
   border: rgb(97, 95, 95) 2px solid;
   font-weight: bolder;
+}
+.sousEntete > button:hover {
+  background: #bff1b7;
+  cursor: pointer;
 }
 /*/////////////////////////// Section Carousel /////////////////////////*/
 .imgPromo{
@@ -168,7 +177,8 @@ body {
   list-style-type: none;
 }
 .carouselImg > li > img{
-  animation: carouselImage 10s infinite;
+  animation: carouselImage 15s infinite;
+  
   transition: ease-in-out;
   display: flex;
 }
@@ -250,9 +260,7 @@ body {
   text-wrap: wrap;
   text-align: center;
 }
-.produitPromo > .produitImg > input:checked{
-    background-color:#76db66;
-}
+
 .produitPromo > .produitImg:focus {
   background-color:#76db66;
   transition: 0.75s ease-in all ;
@@ -337,7 +345,8 @@ body {
 }
 .lienOrdi > button {
   padding: 2rem;
-  width: 15rem;
+  width: 15vw;
+  height: 15vh;
   border-radius: 1rem;
   border: none;
   font-weight: bold;
@@ -359,7 +368,8 @@ body {
 }
 .lienPiece > button {
   padding: 2rem;
-  width: 15rem;
+  width: 15vw;
+  height: 15vh;
   border-radius: 1rem;
   border: none;
   font-weight: bold;
@@ -450,11 +460,12 @@ body {
   border-radius: 2rem;
   padding: 2.5rem;
   margin-top: 5rem;
-  width: 20rem;
+  width: 20vw;
+  height: 20vh;
   background-color: #76db66;
 }
 .ConteneurEntreprise > button:focus > h2 {
-  opacity: 0;
+opacity: 0;
 transition: all 1s ease-in-out;
 }
 .ConteneurEntreprise > button:focus::after {
@@ -498,22 +509,32 @@ top: 3rem;
 .courrielInput {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "texteCourriel mail" "boutonRecherche boutonRecherche";
-  align-content: center;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas: "texteCourriel . ." "boutonRecherche envois .";
+  align-items: center;
   font-size: 1.5rem;
 }
 .texteCourriel {
   grid-area: texteCourriel;
   margin-left: 3rem;
-}
-.mail {
-  grid-area: mail;
-  align-self: center;
-  margin-right: 3rem;
-  color: #1edb01;
+  flex-wrap: wrap;
+  text-align: center;
 }
 .boutonRecherche {
   grid-area: boutonRecherche;
+}
+.envois {
+  grid-area: envois;
+  margin-right: 5rem;
+}
+.envois {
+  color: #1edb01;
+  cursor: pointer;
+}
+
+.envoisReactif:hover::after{
+  color: #01d0db;
+  content: "✓";
 }
 .courriel {
   display: flex;
@@ -521,7 +542,7 @@ top: 3rem;
   align-items: center;
 }
 .conteneurCourriel {
-  width: 49vw;
+  width: 75%;
   height: 50vh;
   background: var(
     --Gradient-optionnelle,
@@ -534,7 +555,7 @@ top: 3rem;
   display: flex;
   border-radius: 5rem;
   justify-self: center;
-  padding: 1rem;
+  padding: -1rem;
   margin-top: 10rem;
   margin-bottom: 5rem;
 }
@@ -617,7 +638,9 @@ top: 3rem;
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 10rem;
+}
+.contactInfo {
+  justify-content: space-evenly;
 }
 .lien1 > li {
   list-style: none;
@@ -639,7 +662,7 @@ top: 3rem;
 }
 .pieddepage {
   display: flex;
-  height: 90vh;
+  height: 95vh;
   background: var(--septieme-couleur, #083b01);
   flex-direction: column;
   width: 100%;
@@ -649,7 +672,9 @@ top: 3rem;
   display: flex;
   flex-direction: row;
   justify-content: center;
-  gap: 10rem;
+}
+.pieddepageLien {
+  justify-content: space-evenly;
 }
 .btnCreerFin{
   padding: 2rem;
@@ -662,6 +687,53 @@ top: 3rem;
   text-wrap: nowrap;
 }
 @media (min-width: 576px) and (max-width: 991px) {
+  .courrielInput {
+
+  font-size: 0.75rem;
 }
-@media (min-width: 992px) {
+.btnCreer > button {
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column start;
+
 }
+.sousEntete > button {
+  padding: 1rem;
+  width: 7rem;
+}
+.imageCarousel{
+  width: 70vw;
+  height: 50vh;
+}
+.textePremier{
+  font-size: 3rem;
+}
+.textePromotion{
+  font-size: 3rem;
+}
+.lienPiece{
+  font-size: 0.75rem;
+  width: 50%;
+
+}
+.lienOrdi{
+  font-size: 0.75rem;
+  width: 50%;
+
+}
+.pageLien{
+  gap: 4rem;
+}
+.lienOrdi>button{
+  font-size: 1rem;
+  text-wrap: nowrap;
+  width: 50%;
+}
+.lienPiece>button{
+  font-size: 1rem;
+  text-wrap: nowrap;
+  width: 50%;
+
+}
+}
+

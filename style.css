@@ -1,4 +1,9 @@
+/*/////////////////////////// Section police /////////////////////////*/
+
 @import url("https://fonts.googleapis.com/css2?family=Nabla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+/*/////////////////////////// Section Animation /////////////////////////*/
+
 @keyframes carouselImage {
   from {
     transform: translateX(0%);
@@ -143,7 +148,7 @@ body {
   background: #bff1b7;
   cursor: pointer;
 }
-/*/////////////////////////// Section Carousel /////////////////////////*/
+/*/////////////////////////// Section Carousel image /////////////////////////*/
 .imgPromo {
   display: flex;
   width: 80%;
@@ -436,6 +441,8 @@ body {
   margin-top: 1.2rem;
   padding: 1rem;
 }
+/*/////////////////////////// Section entreprise /////////////////////////*/
+
 .entreprise {
   margin-top: 5rem;
   display: flex;
@@ -497,7 +504,7 @@ body {
   position: relative;
 }
 
-/*/////////////////////////// Section carte interactive /////////////////////////*/
+/*/////////////////////////// Section carte interactive et courriel/////////////////////////*/
 
 .courrielInput {
   display: grid;
@@ -552,7 +559,7 @@ body {
   margin-top: 10rem;
   margin-bottom: 5rem;
 }
-/*/////////////////////////// Section courriel /////////////////////////*/
+/*/////////////////////////// Section carte /////////////////////////*/
 
 .carteInteractive {
   display: flex;
@@ -678,6 +685,10 @@ body {
   border-radius: 5rem;
   text-wrap: nowrap;
 }
+
+/*/////////////////////////// Section Media-Query pour adaptabilité en mobile /////////////////////////*/
+
+
 @media (min-width: 576px) and (max-width: 991px) {
   .entete {
     height: 26vh;

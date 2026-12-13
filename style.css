@@ -688,7 +688,6 @@ body {
 
 /*/////////////////////////// Section Media-Query pour adaptabilité en mobile /////////////////////////*/
 
-
 @media (min-width: 576px) and (max-width: 991px) {
   .entete {
     height: 26vh;
